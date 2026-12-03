@@ -31,10 +31,11 @@ pub mod evm {
     pub use alloy_evm::{Evm, EvmEnv, precompiles};
 
     pub use dogeos_reth_evm::{
-        DEFAULT_BASE_FEE_OVERHEAD, MAX_L2_BASE_FEE, PRE_TSUKI_V2_MAX_L2_BASE_FEE,
-        ReceiptBuilderCtx, ScrollBaseFeeProvider, ScrollBlockExecutionCtx, ScrollBlockExecutor,
-        ScrollBlockExecutorFactory, ScrollDefaultPrecompilesFactory, ScrollEvmFactory,
-        ScrollReceiptBuilder, spec_id_at_timestamp_and_number,
+        DEFAULT_BASE_FEE_OVERHEAD, L2_BASE_FEE_OVERHEAD_SLOT, MAX_L2_BASE_FEE,
+        PRE_TSUKI_V2_MAX_L2_BASE_FEE, ReceiptBuilderCtx, ScrollBaseFeeProvider,
+        ScrollBlockExecutionCtx, ScrollBlockExecutor, ScrollBlockExecutorFactory,
+        ScrollDefaultPrecompilesFactory, ScrollEvmFactory, ScrollReceiptBuilder,
+        spec_id_at_timestamp_and_number,
     };
 
     #[cfg(feature = "scroll-compress-info")]

@@ -69,9 +69,9 @@ fn assert_unresolved_node_abort<T>(read: impl FnOnce() -> T) {
 
 /// Storage slot of the L2 base-fee overhead in the L2SystemConfig contract.
 ///
-/// Mirrors the private constant the shared calculator reads; it exists here so the proof's
-/// documentation and tests can name the slot the rule depends on.
-pub const L2_BASE_FEE_OVERHEAD_SLOT: U256 = U256::from_limbs([101, 0, 0, 0]);
+/// Re-exported from the shared base-fee calculator so the proof's documentation and tests can
+/// name the slot the rule depends on.
+pub use sbv_primitives::types::evm::L2_BASE_FEE_OVERHEAD_SLOT;
 
 /// State commit mode for the block witness verification process.
 #[derive(Clone, Debug, Hash, PartialEq, Eq, serde::Serialize, serde::Deserialize)]
